@@ -1,0 +1,16 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+.my-btn{
+    padding: 10px 30px;
+    background-color: antiquewhite;
+    transition: transform 0.5s ease;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.my-btn:hover{
+    transform: scale(1.05);
+}
